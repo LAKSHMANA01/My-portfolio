@@ -1,13 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <title>Lakshmana H M | Software Engineer — MERN Stack &amp; Cloud-Native</title>
+    <meta
+      name="description"
+      content="Portfolio of Lakshmana H M, a Software Engineer in Bengaluru with 2 years of experience in MERN Stack, Next.js, TypeScript, AWS, DevOps (CircleCI, Argo CD), Testing, Observability, and Generative AI."
+    />
+    <meta property="og:title" content="Lakshmana H M | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Software Engineer with 2 years of experience building scalable MERN &amp; Next.js applications, AWS cloud-native infrastructure, and CI/CD pipelines."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
     <link
       href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
@@ -15,241 +31,798 @@
     />
   </head>
   <body>
-    <header>
-      <i id="bar" class="bx bx-menu"></i>
-      <nav id="item">
-        <ul class="box">
-          <li><a href="#intro">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#skills-section">Skills</a></li>
-          <li><a href="#projects-section">Project</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-spotlight" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <div class="container nav-wrapper">
+        <a href="#intro" class="brand" aria-label="Lakshmana H M Home">
+          <span class="brand-mark">lakshmana<span class="brand-accent">.dev</span></span>
+        </a>
+
+        <div class="nav-controls">
+          <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+              <li><a href="#intro" class="nav-link active">Home</a></li>
+              <li><a href="#about" class="nav-link">About</a></li>
+              <li><a href="#experience" class="nav-link">Experience</a></li>
+              <li><a href="#services" class="nav-link">Expertise</a></li>
+              <li><a href="#skills-section" class="nav-link">Skills</a></li>
+              <li><a href="#projects-section" class="nav-link">Projects</a></li>
+              <li><a href="#education" class="nav-link">Credentials</a></li>
+              <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle color theme"
+            title="Switch light/dark theme"
+          >
+            <i class="fas fa-sun" aria-hidden="true"></i>
+          </button>
+
+          <button
+            id="menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            <i id="bar" class="bx bx-menu" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
     </header>
 
-    <section class="intro" id="intro">
-      <div class="intro-text">
-        <h1>
-          Hello, It's Me<br /><span>LAKSHMAN</span><br />And I'm a
-          <span class="typing-animation">Web Dev</span>
-        </h1>
-        <p>
-          I create visually engaging, user-friendly websites that bring ideas to
-          life. Take a look at my work and let's create something amazing!
-        </p>
-        <div class="social-links">
-          <a href="https://wa.me/7483797893"><i class="fab fa-whatsapp"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a
-            href="https://www.linkedin.com/in/lakshmana-h-m-391802279?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-            ><i class="fab fa-linkedin-in"></i
-          ></a>
-          <!-- <a href="#"><i class="fab fa-tiktok"></i></a> -->
-          <a href="https://github.com/LAKSHMANA01"
-            ><i class="fab fa-github"></i
-          ></a>
-        </div>
+    <main>
+      <!-- Hero / Intro Section -->
+      <section class="intro section" id="intro">
+        <div class="container intro-grid">
+          <div class="intro-text reveal">
+            <div class="hero-badges">
+              <span class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                Software Engineer &bull; 2 Years Experience
+              </span>
+              <span class="location-badge">
+                <i class="fas fa-location-dot" aria-hidden="true"></i>
+                Bengaluru, India
+              </span>
+            </div>
 
-        <a href="LAKSHMANA_Destination.pdf" class="e" download>Download CV</a>
-        <!-- <a href="assets/cv.pdf" download>
-          <button>Download CV</button>
-        </a> -->
-      </div>
-      <div class="intro-image">
-        <img src="image.png" alt="Havindu Hemal" />
-      </div>
-    </section>
+            <h1>
+              Building reliable <span class="highlight">cloud-native web</span> products.
+            </h1>
 
-    <section class="about" id="about">
-      <div class="about-image">
-        <img src="image.png" alt="Havindu Hemal" />
-      </div>
-      <div class="about-text">
-        <h2>About <span>Me</span></h2>
-        <h3>Full Stack Developer!</h3>
-        <p>
-          I am a motivated Full Stack Developer passionate about creating
-          visually appealing and user-friendly websites. With a solid foundation
-          in both front-end and back-end technologies, I strive to deliver
-          responsive designs and seamless functionality that enhance user
-          experiences. I am actively seeking job opportunities to leverage my
-          skills and contribute to innovative projects. I invite you to explore
-          my resume to see my background, projects, and achievements. Let’s
-          connect and discuss how I can add value to your team!
-        </p>
-        <a href="#" class="btn">More About Me</a>
-      </div>
-    </section>
+            <p class="hero-role">
+              <span class="role-prefix">Lakshmana H M &mdash;</span>
+              <span class="typing-animation" aria-live="polite">Software Engineer</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </p>
 
-    <section class="services" id="services">
-      <h2>My <span>Services</span></h2>
-      <div class="services-container">
-        <div class="service-box">
-          <div class="service-icon">⚙️</div>
-          <h3>Web Development</h3>
-          <p>
-            Building responsive, dynamic websites using the latest technologies
-            to ensure optimal performance and user experience.
-          </p>
-          <a href="#" class="btn">learn more</a>
-        </div>
-        <div class="service-box">
-          <div class="service-icon">💻</div>
-          <h3>Web Design</h3>
-          <p>
-            Crafting clean, modern, and user-centric website designs that
-            enhance visual appeal and usability.
-          </p>
-          <a href="#" class="btn">learn more</a>
-        </div>
-        <div class="service-box">
-          <div class="service-icon">🌐</div>
-          <h3>Full Stack Development</h3>
-          <p>
-            Delivering complete web solutions by integrating front-end and
-            back-end technologies for seamless functionality.
-          </p>
-          <a href="#" class="btn">learn more</a>
-        </div>
-      </div>
-    </section>
+            <p class="hero-summary">
+              Software Engineer with <strong>2 years of hands-on experience</strong> building
+              scalable full-stack applications with the <strong>MERN stack</strong>,
+              <strong>Next.js</strong>, and <strong>TypeScript</strong>, backed by
+              <strong>AWS infrastructure</strong>, CI/CD automation, end-to-end testing, and
+              production observability.
+            </p>
 
-    <div class="skills-section" id="skills-section">
-      <h2>Technical Skills</h2>
-      <div class="skill-bar">
-        <p>HTML</p>
-        <div class="progress">
-          <div class="progress-done" data-done="90"></div>
-        </div>
-      </div>
+            <div class="hero-actions">
+              <a href="#projects-section" class="btn btn-primary">
+                View Projects
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="LAKSHMANA_Destination.pdf" class="btn btn-outline" download>
+                <i class="fas fa-download" aria-hidden="true"></i>
+                Download CV
+              </a>
+              <a href="#contact" class="btn btn-ghost">
+                Contact Me
+              </a>
+            </div>
 
-      <div class="skill-bar">
-        <p>CSS</p>
-        <div class="progress">
-          <div class="progress-done" data-done="60"></div>
-        </div>
-      </div>
+            <div class="social-links" aria-label="Social Links">
+              <a
+                href="https://www.linkedin.com/in/lakshmana-h-m-391802279"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://github.com/LAKSHMANA01"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <i class="fab fa-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="mailto:lakshmanahm01@gmail.com"
+                aria-label="Send Email"
+                title="lakshmanahm01@gmail.com"
+              >
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://wa.me/917483797893"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                title="WhatsApp (+91-7483797893)"
+              >
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
 
-      <div class="skill-bar">
-        <p>Javascript</p>
-        <div class="progress">
-          <div class="progress-done" data-done="85"></div>
-        </div>
-      </div>
-
-      <div class="skill-bar">
-        <p>Python</p>
-        <div class="progress">
-          <div class="progress-done" data-done="50"></div>
-        </div>
-      </div>
-
-      <div class="skill-bar">
-        <p>Java</p>
-        <div class="progress">
-          <div class="progress-done" data-done="75"></div>
-        </div>
-      </div>
-      <div class="skill-bar">
-        <p>React Js</p>
-        <div class="progress">
-          <div class="progress-done" data-done="75"></div>
-        </div>
-      </div>
-
-      <h2>Professional Skills</h2>
-      <div class="circular-skills">
-        <div class="circle" data-percent="90">
-          <div class="inner-circle">90%</div>
-          <p>Creativity</p>
-        </div>
-
-        <div class="circle" data-percent="65">
-          <div class="inner-circle">65%</div>
-          <p>Communication</p>
-        </div>
-
-        <div class="circle" data-percent="75">
-          <div class="inner-circle">75%</div>
-          <p>Problem Solving</p>
-        </div>
-
-        <div class="circle" data-percent="85">
-          <div class="inner-circle">85%</div>
-          <p>Teamwork</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="projects-section" id="projects-section">
-      <h2>Latest <span>Project</span></h2>
-      <div class="projects-container">
-        <div class="project-card">
-          <img src="image2.png" alt="Project 1" />
-        </div>
-        <div class="project-card">
-          <img src="image4.png" alt="Project 2" />
-        </div>
-        <div class="project-card">
-          <img src="image3.png" alt="Project 3" />
-        </div>
-      </div>
-    </div>
-
-    <section class="contact" id="contact">
-      <div class="contact-content">
-        <div class="contact-info">
-          <h2>Contact <span>Me</span></h2>
-          <p>Let's Work Together</p>
-          <p>
-            I’m excited to connect and explore how we can collaborate to bring
-            your ideas to life. Whether you have a project in mind or just want
-            to discuss possibilities, I'm here to help!
-          </p>
-          <p><strong>Email:</strong> lakshmanahm01@gmail.com</p>
-          <p><strong>Phone:</strong>7483797893</p>
-          <div class="social-links">
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://github.com/LAKSHMANA01"
-              ><i class="fab fa-github"></i
-            ></a>
+          <div class="intro-visual reveal">
+            <div class="profile-frame">
+              <img
+                src="profile-hero.jpg"
+                alt="Lakshmana H M — Software Engineer"
+                class="profile-photo"
+                decoding="async"
+              />
+            </div>
+            <div class="visual-badges">
+              <div class="floating-card floating-card-top">
+                <i class="fab fa-aws" aria-hidden="true"></i>
+                <div>
+                  <span class="fc-title">AWS Certified</span>
+                  <span class="fc-sub">Cloud Practitioner</span>
+                </div>
+              </div>
+              <div class="floating-card floating-card-bottom">
+                <i class="fas fa-code-branch" aria-hidden="true"></i>
+                <div>
+                  <span class="fc-title">2 Years Exp.</span>
+                  <span class="fc-sub">MERN &amp; Cloud-Native</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="contact-form">
-          <form action="https://formspree.io/f/xrbzwwzy" method="POST">
-            <input
-              type="text"
-              name="name"
-              placeholder="Enter Your Name"
-              required
-            />
-            <input
-              type="email"
-              name="email"
-              placeholder="Enter Your Email"
-              required
-            />
-            <input
-              type="text"
-              name="subject"
-              placeholder="Enter Your Subject"
-              required
-            />
-            <textarea
-              name="message"
-              placeholder="Enter Your Message"
-              required
-            ></textarea>
-            <button type="submit" class="btn">Submit</button>
-          </form>
+
+        <div class="container metrics-strip reveal">
+          <div class="metric-item">
+            <span class="metric-value">2 Years</span>
+            <span class="metric-label">Software Engineering Experience</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">MERN + Next.js</span>
+            <span class="metric-label">Full-Stack &amp; TypeScript Delivery</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">AWS &amp; GitOps</span>
+            <span class="metric-label">EKS, ECR, CircleCI &amp; Argo CD</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">Quality &amp; AI</span>
+            <span class="metric-label">Playwright, New Relic &amp; GenAI</span>
+          </div>
         </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div class="about-image-wrap reveal">
+            <div class="about-image">
+              <img src="profile-about.jpg" alt="Lakshmana H M" loading="lazy" decoding="async" />
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <span class="section-eyebrow">Profile Summary</span>
+            <h2>About <span>Me</span></h2>
+            <h3>Software Engineer &bull; MERN Stack &amp; Cloud-Native Developer</h3>
+            <p>
+              I am a Software Engineer with <strong>2 years of hands-on professional experience</strong>
+              designing, building, and operating cloud-native web applications. Working across the
+              MERN stack alongside Next.js, TypeScript, REST APIs, and GraphQL, I bridge frontend
+              craft, backend reliability, and production infrastructure.
+            </p>
+            <p>
+              My work spans AWS (EKS, ECR, EC2, S3, Lambda, CloudWatch), automated CI/CD pipelines
+              with CircleCI and Argo CD, test automation with Playwright, Jest, Mocha, and Chai,
+              code quality with SonarQube, and observability via New Relic, CloudWatch, and Splunk.
+              I am also an <strong>AWS Certified Cloud Practitioner</strong> exploring Generative and
+              Agentic AI tooling including LangChain, OpenAI, Hugging Face, and n8n.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-chip">
+                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                Production Observability &amp; Reliability
+              </div>
+              <div class="about-chip">
+                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                Cloud-Native Migration &amp; CI/CD
+              </div>
+              <div class="about-chip">
+                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                E2E Testing &amp; Tracking Validation
+              </div>
+              <div class="about-chip">
+                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                Generative &amp; Agentic AI Workflows
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <a href="#experience" class="btn btn-primary">View Experience</a>
+              <a href="#contact" class="btn btn-outline">Connect With Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="experience section" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Career Journey &bull; 2 Years Completed</span>
+            <h2>Professional <span>Experience</span></h2>
+            <p class="section-subtitle">
+              Delivering production web platforms, cloud-native infrastructure migrations, automated
+              CI/CD pipelines, and end-to-end quality engineering.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-card reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-header">
+                <div>
+                  <span class="exp-badge">Move Inc. (Realtor.com)</span>
+                  <h3>Software Engineer &mdash; News &amp; Insights Platform</h3>
+                </div>
+                <span class="exp-meta">
+                  <i class="fas fa-layer-group" aria-hidden="true"></i>
+                  Web Quality, Observability &amp; Platform Engineering
+                </span>
+              </div>
+
+              <div class="stack-tags">
+                <span>Next.js</span>
+                <span>React</span>
+                <span>AWS</span>
+                <span>EKS</span>
+                <span>S3</span>
+                <span>New Relic</span>
+                <span>CircleCI</span>
+                <span>Argo CD</span>
+                <span>Playwright</span>
+                <span>WordPress VIP</span>
+              </div>
+
+              <ul class="exp-list">
+                <li>
+                  Owned quality and observability for the News &amp; Insights web app; cleaned up noisy
+                  New Relic errors and improved source-map visibility to stabilize the platform during
+                  a unique-users decline.
+                </li>
+                <li>
+                  Designed and strengthened Playwright-based E2E and regression suites, plus tracking
+                  validation, so analytics teams could rely on accurate product signals.
+                </li>
+                <li>
+                  Hardened CI/CD and SSG infrastructure with platform teams to deliver reliable build,
+                  test, and reporting pipelines.
+                </li>
+                <li>
+                  Investigated production issues (performance, tracking, content) end-to-end and drove
+                  fixes; provided regular status, risk, and blocker updates to stakeholders.
+                </li>
+              </ul>
+            </article>
+
+            <article class="timeline-card reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-header">
+                <div>
+                  <span class="exp-badge">Move Inc. &mdash; Leads Platform</span>
+                  <h3>Software Engineer &mdash; Skyway Adoption</h3>
+                </div>
+                <span class="exp-meta">
+                  <i class="fas fa-cloud" aria-hidden="true"></i>
+                  Cloud-Native Migration &amp; DevOps
+                </span>
+              </div>
+
+              <div class="stack-tags">
+                <span>AWS EKS</span>
+                <span>AWS ECR</span>
+                <span>GitHub Cloud</span>
+                <span>CircleCI</span>
+                <span>Argo CD</span>
+              </div>
+
+              <ul class="exp-list">
+                <li>
+                  Modernized development infrastructure by migrating from legacy enterprise tools to
+                  cloud-native solutions.
+                </li>
+                <li>
+                  Designed and developed CI/CD pipelines using CircleCI and Argo CD for automated,
+                  reliable deployments.
+                </li>
+                <li>
+                  Created and managed AWS infrastructure (EKS clusters, ECR repositories) supporting
+                  the Leads Platform.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Expertise / Services Section -->
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">What I Deliver</span>
+            <h2>Core <span>Expertise</span></h2>
+            <p class="section-subtitle">
+              End-to-end software engineering across full-stack development, cloud infrastructure,
+              quality automation, and modern AI workflows.
+            </p>
+          </div>
+
+          <div class="services-container">
+            <article class="service-box reveal">
+              <div class="service-icon">
+                <i class="fas fa-code" aria-hidden="true"></i>
+              </div>
+              <h3>Full-Stack Web Engineering</h3>
+              <p>
+                Building scalable, type-safe frontend and backend applications using React.js,
+                Next.js (App Router), Node.js, TypeScript, MongoDB, REST APIs, and GraphQL.
+              </p>
+              <a href="#projects-section" class="btn btn-outline btn-sm">See Projects</a>
+            </article>
+
+            <article class="service-box reveal">
+              <div class="service-icon">
+                <i class="fas fa-cloud-arrow-up" aria-hidden="true"></i>
+              </div>
+              <h3>Cloud-Native &amp; DevOps</h3>
+              <p>
+                Architecting and automating AWS infrastructure (EKS, ECR, EC2, S3, Lambda,
+                CloudWatch), Docker containers, and GitOps CI/CD pipelines via CircleCI &amp; Argo CD.
+              </p>
+              <a href="#experience" class="btn btn-outline btn-sm">View Experience</a>
+            </article>
+
+            <article class="service-box reveal">
+              <div class="service-icon">
+                <i class="fas fa-shield-halved" aria-hidden="true"></i>
+              </div>
+              <h3>Quality, Observability &amp; GenAI</h3>
+              <p>
+                Ensuring production confidence with Playwright E2E, Jest/Mocha/Chai, SonarQube,
+                New Relic, CloudWatch, Splunk, and Agentic AI workflows with LangChain, OpenAI &amp; n8n.
+              </p>
+              <a href="#skills-section" class="btn btn-outline btn-sm">Explore Stack</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section class="skills-section section" id="skills-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Tech Stack &amp; Capabilities</span>
+            <h2>Technical <span>Skills</span></h2>
+            <p class="section-subtitle">
+              Tools, frameworks, cloud platforms, observability stacks, and AI technologies I work
+              with in production and personal projects.
+            </p>
+          </div>
+
+          <div class="skill-filters reveal" role="tablist" aria-label="Skill Categories">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="languages">Languages &amp; Frameworks</button>
+            <button type="button" class="filter-btn" data-filter="cloud">Cloud &amp; DevOps</button>
+            <button type="button" class="filter-btn" data-filter="quality">Testing &amp; Observability</button>
+            <button type="button" class="filter-btn" data-filter="ai">Generative AI</button>
+            <button type="button" class="filter-btn" data-filter="tools">Databases &amp; Tools</button>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-category-card reveal" data-category="languages">
+              <div class="skill-cat-header">
+                <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                <h3>Languages &amp; Frameworks</h3>
+              </div>
+              <div class="skill-pills">
+                <span>JavaScript</span>
+                <span>TypeScript</span>
+                <span>React.js</span>
+                <span>Next.js</span>
+                <span>Node.js</span>
+                <span>REST APIs</span>
+                <span>GraphQL</span>
+                <span>Redux Toolkit</span>
+                <span>Tailwind CSS</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card reveal" data-category="cloud">
+              <div class="skill-cat-header">
+                <i class="fab fa-aws" aria-hidden="true"></i>
+                <h3>Cloud &amp; DevOps</h3>
+              </div>
+              <div class="skill-pills">
+                <span>AWS EKS</span>
+                <span>AWS ECR</span>
+                <span>AWS EC2</span>
+                <span>AWS S3</span>
+                <span>AWS Lambda</span>
+                <span>CloudWatch</span>
+                <span>CircleCI</span>
+                <span>Argo CD</span>
+                <span>Docker</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card reveal" data-category="quality">
+              <div class="skill-cat-header">
+                <i class="fas fa-vial-circle-check" aria-hidden="true"></i>
+                <h3>Testing &amp; Quality</h3>
+              </div>
+              <div class="skill-pills">
+                <span>Playwright</span>
+                <span>Jest</span>
+                <span>Mocha</span>
+                <span>Chai</span>
+                <span>SonarQube</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card reveal" data-category="quality">
+              <div class="skill-cat-header">
+                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                <h3>Observability</h3>
+              </div>
+              <div class="skill-pills">
+                <span>New Relic</span>
+                <span>AWS CloudWatch</span>
+                <span>Splunk</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card reveal" data-category="ai">
+              <div class="skill-cat-header">
+                <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+                <h3>Generative AI</h3>
+              </div>
+              <div class="skill-pills">
+                <span>Hugging Face</span>
+                <span>LangChain</span>
+                <span>OpenAI</span>
+                <span>Agentic AI</span>
+                <span>Fine-tuning</span>
+                <span>n8n</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card reveal" data-category="tools">
+              <div class="skill-cat-header">
+                <i class="fas fa-database" aria-hidden="true"></i>
+                <h3>Databases, Tools &amp; OS</h3>
+              </div>
+              <div class="skill-pills">
+                <span>MongoDB</span>
+                <span>VS Code</span>
+                <span>Windsurf</span>
+                <span>Postman</span>
+                <span>NPM</span>
+                <span>Claude CLI</span>
+                <span>Git / GitHub</span>
+                <span>Linux</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <div class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h4>Cloud-Native Delivery</h4>
+              <p>Migrating legacy workflows to EKS, ECR, CircleCI, and Argo CD GitOps pipelines.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h4>Shift-Left Quality</h4>
+              <p>Playwright E2E, Jest/Mocha/Chai unit tests, tracking validation, and SonarQube gates.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h4>Production Observability</h4>
+              <p>Actionable New Relic, CloudWatch, and Splunk telemetry with clean source-map visibility.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects-section section" id="projects-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Selected Builds</span>
+            <h2>Featured <span>Projects</span></h2>
+            <p class="section-subtitle">
+              Full-stack applications engineered with clean architecture, automated testing, and
+              modern UI state management.
+            </p>
+          </div>
+
+          <div class="projects-container">
+            <article class="project-card reveal">
+              <div class="project-top">
+                <span class="project-type">Capstone Project &bull; 4 Months</span>
+                <span class="project-role">Full Stack Developer</span>
+              </div>
+              <h3>Optimized Field Engineer Task Management System</h3>
+              <p class="project-desc">
+                Built a web-based task management platform for telecom field-engineer dispatch and
+                ticket resolution across Bengaluru.
+              </p>
+              <ul class="project-highlights">
+                <li>
+                  Implemented automated ticketing, intelligent task prioritization, and hazard
+                  management workflows.
+                </li>
+                <li>
+                  Built real-time engineer status updates backed by REST APIs, AWS deployment, and
+                  quality gates via SonarQube, Jest, Mocha, and Chai.
+                </li>
+              </ul>
+              <div class="stack-tags">
+                <span>MERN</span>
+                <span>REST API</span>
+                <span>AWS</span>
+                <span>SonarQube</span>
+                <span>Jest</span>
+                <span>Mocha</span>
+                <span>Chai</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/LAKSHMANA01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  GitHub Profile
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-top">
+                <span class="project-type">Personal Project</span>
+                <span class="project-role">Full Stack Developer</span>
+              </div>
+              <h3>Contact Management System</h3>
+              <p class="project-desc">
+                Developed a type-safe contact management web application featuring secure
+                authentication and complete CRUD capabilities.
+              </p>
+              <ul class="project-highlights">
+                <li>
+                  Engineered with Next.js 14+ App Router and strict TypeScript for end-to-end type
+                  safety.
+                </li>
+                <li>
+                  Implemented centralized state management using Redux Toolkit paired with a
+                  responsive, modular Tailwind CSS interface.
+                </li>
+              </ul>
+              <div class="stack-tags">
+                <span>Next.js 14+ (App Router)</span>
+                <span>TypeScript</span>
+                <span>Redux Toolkit</span>
+                <span>Tailwind CSS</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/LAKSHMANA01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  GitHub Profile
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Certifications Section -->
+      <section class="credentials section" id="education">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Academic &amp; Cloud Credentials</span>
+            <h2>Education &amp; <span>Certifications</span></h2>
+          </div>
+
+          <div class="credentials-grid">
+            <article class="credential-card reveal">
+              <div class="credential-icon">
+                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+              </div>
+              <div class="credential-body">
+                <span class="credential-date">2020 &ndash; 2024</span>
+                <h3>Bachelor of Engineering</h3>
+                <p>
+                  Undergraduate engineering degree providing strong foundations in software
+                  engineering, algorithms, systems, and full-stack development.
+                </p>
+              </div>
+            </article>
+
+            <article class="credential-card reveal">
+              <div class="credential-icon aws">
+                <i class="fab fa-aws" aria-hidden="true"></i>
+              </div>
+              <div class="credential-body">
+                <span class="credential-date">Valid: 2026 &ndash; 2028</span>
+                <h3>AWS Certified Cloud Practitioner</h3>
+                <p>
+                  Validated foundational understanding of AWS cloud architecture, core compute and
+                  storage services, security, and cloud-native operational best practices.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="container contact-content">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">Let's Connect</span>
+            <h2>Contact <span>Me</span></h2>
+            <p class="contact-lead">Let's build reliable, scalable software together.</p>
+            <p>
+              Whether you're looking for a Software Engineer experienced in MERN, Next.js, AWS
+              cloud-native architectures, CI/CD automation, or quality &amp; AI engineering, feel
+              free to reach out.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-email-row">
+                <a href="mailto:lakshmanahm01@gmail.com" class="contact-detail-item">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <span>lakshmanahm01@gmail.com</span>
+                </a>
+                <button
+                  id="copy-email-btn"
+                  type="button"
+                  class="copy-btn"
+                  data-email="lakshmanahm01@gmail.com"
+                  aria-label="Copy email address"
+                >
+                  <i class="far fa-copy" aria-hidden="true"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+              <a href="tel:+917483797893" class="contact-detail-item">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <span>+91-7483797893</span>
+              </a>
+              <div class="contact-detail-item">
+                <i class="fas fa-location-dot" aria-hidden="true"></i>
+                <span>Bengaluru, India</span>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://www.linkedin.com/in/lakshmana-h-m-391802279"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://github.com/LAKSHMANA01"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="fab fa-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://wa.me/917483797893"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              </a>
+              <a href="mailto:lakshmanahm01@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form reveal">
+            <form id="contact-form" action="https://formspree.io/f/xrbzwwzy" method="POST">
+              <div class="form-group">
+                <label for="name" class="sr-only">Your Name</label>
+                <input
+                  id="name"
+                  type="text"
+                  name="name"
+                  placeholder="Enter Your Name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email" class="sr-only">Your Email</label>
+                <input
+                  id="email"
+                  type="email"
+                  name="email"
+                  placeholder="Enter Your Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject" class="sr-only">Subject</label>
+                <input
+                  id="subject"
+                  type="text"
+                  name="subject"
+                  placeholder="Enter Your Subject"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="message" class="sr-only">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Enter Your Message"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                Send Message
+              </button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="current-year">2026</span> Lakshmana H M. Software Engineer &bull; Bengaluru, India.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+          <i class="fas fa-arrow-up" aria-hidden="true"></i>
+          Back to top
+        </a>
       </div>
-    </section>
+    </footer>
 
     <script src="script.js"></script>
   </body>
